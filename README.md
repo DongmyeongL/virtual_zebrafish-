@@ -86,8 +86,11 @@ The CUDA kernels compile on the first run, which takes a few minutes. All model 
 
 ## Licences and data sources
 
-To be completed before public release. Redistribution terms for Fish1, mapZebrain and WARP must be checked.
+- Code: MIT (`LICENSE`). Spinal-network code adapted from Bui-lab/Code: MIT (`third_party/`).
+- Trained parameters: CC BY 4.0. Files derived from third-party data keep the source terms. Full table: [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
+- Sources: Fish1 connectome (Petkova, Januszewski et al. 2025), WARP calcium imaging (Marquez-Legorreta et al. 2026), mapZebrain (Kunst et al. 2019), spinal network (Roussel et al. 2021), body measurements (Scholz et al. 2025; Morgridge FabLab model).
+- No data licence is stated for Fish1, WARP data, mapZebrain or the Morgridge model. Only derived values are shipped (cell positions and edges, population averages, labels, body profiles). Check the source terms before reuse beyond research.
 
 ## Citation
 
-To be added.
+Please cite the source papers listed in [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md) together with this repository.
