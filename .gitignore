@@ -1,0 +1,9 @@
+work/torch_ext/
+work/warp/fc/
+work/warp/a89/
+work/warp/retina_v17/*_curves.npz
+work/warp/retina_v17/*_eval.json
+work/warp/retina_v17/cur_*.npz
+work/*.log
+scripts/**/*.so
+__pycache__/

@@ -1,0 +1,16 @@
+{
+ "gcamp": [
+  1.6346800327301025,
+  0.03178529441356659,
+  1.0,
+  16.125179290771484
+ ],
+ "names": [
+  "tau_d_s",
+  "tau_r_s",
+  "hill_n",
+  "K_spikes"
+ ],
+ "gstep": 6,
+ "source": "gcamp_params.json 에서 hill_n 만 1 로 (criteria_v3_plan amendment_10)"
+}

@@ -1,0 +1,13 @@
+# Tested on Linux x86_64, NVIDIA GPU (24 GB), driver with CUDA 12.4 support.
+name: v17
+channels: [pytorch, nvidia, conda-forge]
+dependencies:
+  - python=3.12
+  - pytorch=2.5.1
+  - pytorch-cuda=12.4
+  - cuda-nvcc=12.4        # custom CUDA kernels are JIT-compiled on first run
+  - cuda-cudart-dev=12.4
+  - ninja
+  - numpy=2.5
+  - scipy=1.18
+  - gxx_linux-64          # body/spinal C++ (only for the tail model)

@@ -1,0 +1,8 @@
+{
+ "best": {
+  "G_W": 0.3,
+  "G_INH": 2.0
+ },
+ "delta": 0.45,
+ "source": "calib_gain.json grid (G_W .3, G_INH 2 passes delta .40-.45, middle .45); user: lower G_INH and delta, 2026-12-15"
+}
